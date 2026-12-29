@@ -1,0 +1,36 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B4 - EP01 连载防吃书审校与留存卡点验收 (Gate 3)"
+session_domain: "domain_1_story"
+
+active_skill: "qiyan233/novelops-skill"
+mode: "auditor_readonly"
+readonly_advisors:
+  - "0xsline/short-drama"
+
+inputs_frozen:
+  - "00_series_brief.md@v1.1"
+  - "01_series_plan/master_outline.md@v1.1"
+  - "02_novelops_state/characters_matrix.yaml@EP00_INIT"
+  - "02_novelops_state/hooks_ledger.yaml@EP00_INIT"
+  - "02_novelops_state/world_rules.yaml@EP00_INIT"
+  - "episodes/ep01/01_script_draft.md@v1.0"
+
+scope: "只读审校 EP01 初稿 → 修订冻结 01_script_final.md → 推进更新 02_novelops_state/ 至 @EP01_END"
+
+constraints:
+  episode_words_cn: "280-420"
+  aspect_ratio: "9:16"
+  no_english_prompts_in_script: true
+  hard_stop_stage: "Stage B6"
+
+output_target:
+  - "episodes/ep01/02_audit_notes.md"
+  - "episodes/ep01/01_script_final.md"
+  - "02_novelops_state/*.yaml (@EP01_END)"
+
+gate_criteria:
+  - "纯对白+OS汉字数严格落入 280-420 字"
+  - "知情权零越界，物理声学规则 WR_01..WR_06 严格合规"
+  - "0-3s强钩子、20-25s翻转、当众打脸爽点、集尾断章悬念全达标"
+  - "Gate 3 独立审查 VERDICT: PASS"

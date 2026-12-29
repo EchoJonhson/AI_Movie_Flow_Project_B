@@ -1,0 +1,33 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B1 - 连载防吃书外部状态库初始化"
+session_domain: "domain_1_story"
+
+active_skill: "qiyan233/novelops-skill"
+mode: "writer"
+readonly_advisors:
+  - "0xsline/short-drama"
+
+inputs_frozen:
+  - "00_series_brief.md@v1.0"
+  - "01_series_plan/master_outline.md@v1.0"
+
+scope: "初始化 02_novelops_state/ 三大 Truth Files（状态锚定 @EP00_INIT，即 EP01 开场前一瞬）"
+
+constraints:
+  total_episodes: 30
+  canonical_ids_required: true
+  state_anchor: "EP00_INIT"
+  hard_stop_stage: "Stage B6"
+
+output_target:
+  - "02_novelops_state/characters_matrix.yaml"
+  - "02_novelops_state/hooks_ledger.yaml"
+  - "02_novelops_state/world_rules.yaml"
+
+gate_criteria:
+  - "所有 CHR_01..CHR_06 的知情权边界(known_facts / unknown_facts)严密无漏洞"
+  - "核心伏笔 HK_01..HK_06 完整登记埋设集与预期回收集"
+  - "声纹物理规则与后续 EP01–EP30 剧情逻辑 100% 自洽"
+
+on_upstream_conflict: "停止生成，先上报总纲与设定冲突点。"

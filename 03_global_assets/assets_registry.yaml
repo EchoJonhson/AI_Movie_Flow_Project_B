@@ -1,0 +1,114 @@
+# 03_global_assets/assets_registry.yaml
+# 全剧复用视觉与音色资产注册表 (Canonical Asset Registry - v1.1 APPROVED)
+# 遵循 62656456/ai-film-skills (character-asset / scene-asset / prop-asset) 规范
+
+registry_version: "1.1"
+project_title: "第七秒不在场"
+imaging_style: "Photorealistic contemporary Chinese urban suspense cinema still, ARRI Alexa Mini LF, Cooke lenses, natural East Asian skin texture, cool steel-cyan (5600K) vs warm amber-tungsten (3200K) color contrast, zero text, zero watermark, zero UI frame."
+aspect_ratio_standard: "9:16"
+safe_zone_rule: "Headroom 10%-14% at top; bottom 18%-22% strictly reserved as subtitle/caption safe zone with no critical hands, props, or clues."
+
+characters:
+  CHR_01:
+    name: "沈知微"
+    active_look: "CHR_01_LOOK_A"
+    role: "女主角 / 天才声纹鉴定师"
+    voice_id: "VOICE_CHR_01_ZH_FEMALE_COOL_ALTO"
+    voice_profile: "清冷克制、略带金属质感与锋利咬字的中低音御姐声线"
+    color_key: "墨黑 + 冷白 + 哑光银（高冷静感）"
+    files:
+      portrait_9x16: "03_global_assets/characters/CHR_01_沈知微_LOOK_A_定妆立绘_9x16.png"
+      turnaround_sheet: "03_global_assets/characters/CHR_01_沈知微_LOOK_A_三视图.png"
+      libtv_portrait: "04_libtv_import_pack/01_characters/CHR_01_沈知微_LOOK_A_定妆立绘_9x16.png"
+      libtv_turnaround: "04_libtv_import_pack/01_characters/CHR_01_沈知微_LOOK_A_三视图.png"
+    dimensions: { portrait: "756x1344", turnaround: "1344x756" }
+    qc_status: "APPROVED"
+
+  CHR_02:
+    name: "陆沉舟"
+    active_look: "CHR_02_LOOK_A"
+    role: "男主角 / 天衡集团首席风控总监"
+    voice_id: "VOICE_CHR_02_ZH_MALE_DEEP_BARITONE"
+    voice_profile: "低沉磁性、冷静压迫感的男中低音"
+    color_key: "深炭灰 + 炭黑 + 暗酒红点缀（沉稳威压感）"
+    files:
+      portrait_9x16: "03_global_assets/characters/CHR_02_陆沉舟_LOOK_A_定妆立绘_9x16.png"
+      turnaround_sheet: "03_global_assets/characters/CHR_02_陆沉舟_LOOK_A_三视图.png"
+      libtv_portrait: "04_libtv_import_pack/01_characters/CHR_02_陆沉舟_LOOK_A_定妆立绘_9x16.png"
+      libtv_turnaround: "04_libtv_import_pack/01_characters/CHR_02_陆沉舟_LOOK_A_三视图.png"
+    dimensions: { portrait: "756x1344", turnaround: "1344x756" }
+    qc_status: "APPROVED"
+
+  CHR_03:
+    name: "周叙白"
+    active_look: "CHR_03_LOOK_A"
+    role: "L2 中反派 / 天衡技术合伙人"
+    voice_id: "VOICE_CHR_03_ZH_MALE_SMOOTH_TENOR"
+    voice_profile: "表面温润圆滑、略带轻蔑优越感的中高男声，破防时尖锐微颤"
+    color_key: "浅香槟珍珠白 + 浅灰 + 镀金点缀（与男主/女主鲜明区隔）"
+    files:
+      portrait_9x16: "03_global_assets/characters/CHR_03_周叙白_LOOK_A_定妆立绘_9x16.png"
+      turnaround_sheet: "03_global_assets/characters/CHR_03_周叙白_LOOK_A_三视图.png"
+      libtv_portrait: "04_libtv_import_pack/01_characters/CHR_03_周叙白_LOOK_A_定妆立绘_9x16.png"
+      libtv_turnaround: "04_libtv_import_pack/01_characters/CHR_03_周叙白_LOOK_A_三视图.png"
+    dimensions: { portrait: "756x1344", turnaround: "1344x756" }
+    qc_status: "APPROVED"
+
+locations:
+  LOC_01:
+    name: "天衡听证签约厅"
+    files:
+      master_9x16: "03_global_assets/locations/LOC_01_天衡听证签约厅_主视角_9x16.png"
+      reverse_9x16: "03_global_assets/locations/LOC_01_天衡听证签约厅_反打视角_9x16.png"
+      libtv_master: "04_libtv_import_pack/02_scenes/LOC_01_天衡听证签约厅_主视角_9x16.png"
+      libtv_reverse: "04_libtv_import_pack/02_scenes/LOC_01_天衡听证签约厅_反打视角_9x16.png"
+    dimensions: { master: "756x1344", reverse: "756x1344" }
+    qc_status: "APPROVED"
+
+  LOC_02:
+    name: "地下声纹鉴定舱"
+    files:
+      master_9x16: "03_global_assets/locations/LOC_02_地下声纹鉴定舱_主视角_9x16.png"
+      reverse_9x16: "03_global_assets/locations/LOC_02_地下声纹鉴定舱_反打视角_9x16.png"
+      libtv_master: "04_libtv_import_pack/02_scenes/LOC_02_地下声纹鉴定舱_主视角_9x16.png"
+      libtv_reverse: "04_libtv_import_pack/02_scenes/LOC_02_地下声纹鉴定舱_反打视角_9x16.png"
+    dimensions: { master: "756x1344", reverse: "756x1344" }
+    qc_status: "APPROVED"
+
+props:
+  PRP_01:
+    name: "加密声纹母带盘"
+    files:
+      sheet_9x16: "03_global_assets/props/PRP_01_加密声纹母带盘_设定图.png"
+      libtv_sheet: "04_libtv_import_pack/03_props_and_details/PRP_01_加密声纹母带盘_设定图.png"
+    dimensions: "756x1344"
+    qc_status: "APPROVED"
+
+  PRP_02:
+    name: "缺口基准音叉"
+    files:
+      sheet_9x16: "03_global_assets/props/PRP_02_缺口基准音叉_设定图.png"
+      libtv_sheet: "04_libtv_import_pack/03_props_and_details/PRP_02_缺口基准音叉_设定图.png"
+    dimensions: "756x1344"
+    qc_status: "APPROVED"
+
+  PRP_03:
+    name: "双向骨传导监听耳夹"
+    owner_ep01: "CHR_01 (左耳常驻佩戴；S02 结尾接入控台侧口比对离线缓存)"
+    files:
+      embedded_in: "03_global_assets/characters/CHR_01_沈知微_LOOK_A_定妆立绘_9x16.png"
+    qc_status: "APPROVED (embedded in CHR_01 left ear)"
+
+ep01_detail_inserts:
+  - id: "EP01_DET_01"
+    file: "04_libtv_import_pack/03_props_and_details/EP01_DET_01_母带拍案微距_9x16.png"
+    linked_shot: "EP01_S01_SH01"
+  - id: "EP01_DET_02"
+    file: "04_libtv_import_pack/03_props_and_details/EP01_DET_02_缺口音叉激振特写_9x16.png"
+    linked_shot: "EP01_S01_SH07"
+  - id: "EP01_DET_03"
+    file: "04_libtv_import_pack/03_props_and_details/EP01_DET_03_香槟倾洒碎光_9x16.png"
+    linked_shot: "EP01_S01_SH09"
+  - id: "EP01_DET_04"
+    file: "04_libtv_import_pack/03_props_and_details/EP01_DET_04_沈知微瞳孔倒影极特写_9x16.png"
+    linked_shot: "EP01_S02_SH02"

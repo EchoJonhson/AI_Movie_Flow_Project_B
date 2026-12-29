@@ -1,0 +1,61 @@
+# 02_novelops_state/hooks_ledger.yaml
+# 状态版本锚点: @EP01_END | 版本: v1.2 (novelops state-update)
+# 维护主笔: qiyan233/novelops-skill
+
+schema_version: "1.2"
+state_anchor: "EP01_END"
+
+hooks:
+  HK_01:
+    title: "七秒空白行车录音真相"
+    tier: "season_main_mystery"
+    description: "三年前关键车内录音被人为切除七秒，掩盖专利舞弊与资金违规核心指令。"
+    planted_ep: "EP01"
+    expected_payoff_ep: "EP28"
+    current_status: "ACTIVE_PLANTED_EP01"
+    linked_props: ["PRP_01", "PRP_02"]
+
+  HK_02:
+    title: "19Hz 亚音频相位水印当众打脸"
+    tier: "episode_arc_hook"
+    description: "周叙白窃取沈知微的拼接算法做伪证，但算法底层自带 19Hz 相位水印，借缺口音叉 440Hz 基准频经 DSP 差拍解调即可显影篡改爆音。"
+    planted_ep: "EP01"
+    expected_payoff_ep: "EP01"
+    current_status: "RESOLVED_EP01"
+    linked_props: ["PRP_01", "PRP_02"]
+
+  HK_03:
+    title: "底层残轨中的第二人微漏磁起搏器脉冲"
+    tier: "arc_cliffhanger"
+    description: "加密母带底层残轨里潜藏周期性心脏起搏器微漏磁电磁脉冲；EP01 S02 沈知微比对骨传导耳夹(PRP_03)回放缓存，惊觉今晚厅外通道近场擦肩时耳夹离线缓存扫过完全同周期脉冲——真正操盘手就在附近盯着她！"
+    planted_ep: "EP01"
+    expected_payoff_ep: "EP09 (书房EM扰动锁疑) / EP21-EP22 (动机主谋实锤) / EP28 (现场心率比对铁证)"
+    current_status: "ACTIVE_PLANTED_EP01"
+    linked_props: ["PRP_01", "PRP_03"]
+
+  HK_04:
+    title: "缺口音叉 440Hz 物理基准信号源"
+    tier: "prop_foreshadowing"
+    description: "黄铜缺口基准音叉(PRP_02)右侧叉股的三角缺口产生唯一谐波差拍；EP24 作为连续环境回波时间戳配合暗录，EP27 配合物理隔离只读播放机与 DSP 解码器完成 19Hz 水印校验与残轨去混淆输出。"
+    planted_ep: "EP01"
+    expected_payoff_ep: "EP24 / EP27"
+    current_status: "ACTIVE_PLANTED_EP01"
+    linked_props: ["PRP_02"]
+
+  HK_05:
+    title: "陆沉舟的真正暗线动机（失踪兄长陆衡 NPC_01）"
+    tier: "character_secret"
+    description: "陆沉舟表面是冷酷风控总监，实则暗查失踪三年的兄长陆衡(NPC_01)与顾怀安境外起搏器手术担保档案的关系。"
+    planted_ep: "EP01 (异常果断批准盲测与封存) / EP04 (心率突变吐露)"
+    expected_payoff_ep: "EP21 (档案串联) / EP29 (依法解救重逢)"
+    current_status: "ACTIVE_PLANTED_EP01"
+    linked_props: ["PRP_03"]
+
+  HK_06:
+    title: "双向骨传导监听耳夹(PRP_03)与 EM 感应灯环"
+    tier: "sensory_device_hook"
+    description: "沈知微左耳佩戴的哑光银双向骨传导监听耳夹集成压电拾音与微型 EM 电磁感应灯环；EP01 留存厅外近场擦肩离线缓存，EP04 捕捉心率骤变，EP09 靠近恩师胸口怀表旁触发红灯报警制造黄金付费卡点。"
+    planted_ep: "EP01"
+    expected_payoff_ep: "EP09"
+    current_status: "ACTIVE_PLANTED_EP01"
+    linked_props: ["PRP_03"]

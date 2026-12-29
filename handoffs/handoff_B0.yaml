@@ -1,0 +1,40 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B0 - 季播立项、30集总纲与付费卡点规划"
+session_domain: "domain_1_story"
+
+active_skill: "0xsline/short-drama"
+mode: "writer"
+readonly_advisors: []
+
+inputs_frozen:
+  - "/Users/gpr/Documents/Daily/AI_Movie_Flow/README.md"
+  - "/Users/gpr/Documents/Daily/AI_Movie_Flow/flows/flow-b-short-drama-manju.md"
+  - "/Users/gpr/Documents/Daily/AI_Movie_Flow/templates/flow-b-00_series_brief.md"
+  - ".skills_cache/short_drama_0xsline.md"
+
+scope: "全剧 30 集季播顶层规划（立项单、核心爽感矩阵、四层反派体系、四段节奏曲线、30 集分集目录、付费卡点设计、题材合规初审）"
+
+constraints:
+  total_episodes: 30
+  episode_duration_sec: "60-90"
+  episode_words_cn: "280-420"
+  aspect_ratio: "9:16"
+  safe_zone_bottom_pct: "18-22"
+  headroom_top_pct: "10-14"
+  canonical_ids_required: true
+  hard_stop_stage: "Stage B6 (禁止执行 B7 视频生成与 B8 成片混流)"
+  no_mp4_output: true
+
+output_target:
+  - "00_series_brief.md"
+  - "01_series_plan/master_outline.md"
+
+gate_criteria:
+  - "30 集分集梗概与钩子类型 100% 完整"
+  - "前 10 集包含 >=3 个关键剧情集(🔥) 与明确付费卡点(💰 第 9 集)"
+  - "全剧 🔥 占比 25%-35%、💰 占比 10%-15%"
+  - "四层反派递进与五种钩子分布清晰"
+  - "题材合规初审通过（司法调查合法合规、正向价值观）"
+
+on_upstream_conflict: "停止生成正文，先在输出顶部列出冲突的设定文件路径与具体矛盾点，等待裁决。"

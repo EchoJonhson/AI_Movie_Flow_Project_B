@@ -1,0 +1,159 @@
+# 02_novelops_state/characters_matrix.yaml
+# 状态版本锚点: @EP01_END (EP01 结束时刻) | 版本: v1.2 (novelops state-update)
+# 维护主笔: qiyan233/novelops-skill
+
+schema_version: "1.2"
+state_anchor: "EP01_END"
+last_completed_episode: 1
+
+characters:
+  CHR_01:
+    name: "沈知微"
+    role: "女主角 / 天才声纹鉴定师（三年前遭除名）"
+    active_look: "CHR_01_LOOK_A"
+    voice_id: "VOICE_CHR_01_ZH_FEMALE_COOL_ALTO"
+    status: "alive_active"
+    first_appearance: "EP01"
+    public_identity: "被行业封杀的前首席声纹鉴定师"
+    true_identity: "三年前原始母带保管者、19Hz 相位水印算法原创者"
+    core_motivation: "洗刷三年前伪证污名，查明那七秒空白录音背后的完整真相"
+    known_facts:
+      - "周叙白(CHR_03)三年前窃取了她的相位拼接算法，并剪辑掉了那晚行车录音的关键七秒"
+      - "凡经过该拼接算法处理的伪造音频，必残留不可被常规降噪抹除的 19Hz 亚音频相位水印，需借 440Hz 基准频经 DSP 差拍解调显影"
+      - "她随身保管加密声纹母带盘(PRP_01)、缺口基准音叉(PRP_02)及左耳双向骨传导监听耳夹(PRP_03)"
+      - "陆沉舟(CHR_02)是今晚天衡听证签约厅的风控总监，拥有当场叫停并购的权限"
+      - "【EP01 已获知】母带最底层残轨里潜藏第二人的微漏磁心脏起搏器电磁脉冲节律，且与今晚厅外近场擦肩时 PRP_03 离线缓存完全重合"
+      - "【EP01 已证实】陆沉舟已果断叫停并购并用风控双人封存保护了原盘母带 PRP_01"
+    unknown_facts:
+      - "那位起搏器持有者正是自己最敬重的退休恩师顾怀安(CHR_06)"
+      - "陆沉舟暗中调查此案是为了寻找失踪三年的兄长陆衡(NPC_01)"
+      - "林曼(CHR_04)将在 EP02 企图清空入库日志"
+    relations:
+      CHR_02: "临时危险调查同盟（已初步建立专业信任，但仍未知其私下动机）"
+      CHR_03: "背叛者/死敌（窃取算法与执行伪造的直接对象）"
+      CHR_04: "周叙白心腹（EP02 正面交锋）"
+      CHR_05: "尚未直接交锋的幕后资本方"
+      CHR_06: "最敬重的退休恩师（绝对信任盲区，直至 EP08/09 才起疑）"
+
+  CHR_02:
+    name: "陆沉舟"
+    role: "男主角 / 天衡集团首席风控总监"
+    active_look: "CHR_02_LOOK_A"
+    voice_id: "VOICE_CHR_02_ZH_MALE_DEEP_BARITONE"
+    status: "alive_active"
+    first_appearance: "EP01"
+    public_identity: "冷酷理性的天衡集团首席风控总监，手握百亿并购一票否决权"
+    true_identity: "秘密追查三年前兄长陆衡(NPC_01)失踪与霖城集团违规资金案的暗线调查者"
+    core_motivation: "守住风控底线，借助三年前的原始音频线索救回/查明兄长陆衡下落"
+    known_facts:
+      - "霖城集团与天衡的百亿并购案底层存在三年前未结清的异常资金线索"
+      - "沈知微三年前业务档案存在多处可疑审批缺口"
+      - "集团地下设有绝密级声纹鉴定舱(LOC_02)，只有他拥有最高独立权限"
+      - "兄长陆衡(NPC_01)三年前失踪前曾担任顾怀安课题组助理并经手一份跨境医疗担保档案"
+      - "【EP01 已获知】沈知微的 PRP_01 真实存在 19Hz 水印，当场拆穿周叙白伪造爆音；底层残轨竟藏有第二人微漏磁起搏器脉冲且与厅外擦肩缓存重合"
+    unknown_facts:
+      - "顾怀安(CHR_06)就是利用境外医疗手术掩盖罪行并软禁陆衡的终极黑手"
+    relations:
+      CHR_01: "临时核心调查同盟（已拍板暂停签约并双人封存原盘）"
+      CHR_03: "已暴露被锁定嫌疑人（签约被暂停、原盘被风控封存，仍咬死未碰原始七秒）"
+      CHR_04: "受周叙白管辖的实验室主管"
+      CHR_05: "并购对手方副董，表面客套实则提防"
+      CHR_06: "仅知其声学界泰斗名望，尚未将其与兄长失踪直接实锤挂钩"
+
+  CHR_03:
+    name: "周叙白"
+    role: "L2 中反派 / 天衡技术合伙人"
+    active_look: "CHR_03_LOOK_A"
+    voice_id: "VOICE_CHR_03_ZH_MALE_SMOOTH_TENOR"
+    status: "alive_active"
+    first_appearance: "EP01"
+    public_identity: "年轻有为的新锐声纹专家、天衡技术合伙人"
+    true_identity: "窃取沈知微算法的投机者，三年前受指令剪辑七秒伪证的共犯（非真正拔电源者）"
+    core_motivation: "顺利完成今晚百亿并购签约巩固地位，捂死三年前造假黑历史"
+    known_facts:
+      - "三年前自己亲自删改并导出了公开版证言音频（以为常规降噪已擦净痕迹）"
+      - "赵坤成(CHR_05)背后握有自己的把柄并许诺扶自己上位"
+      - "沈知微曾试图保留原始母带，但他以为早已被销毁"
+      - "【EP01 已发生】自己的拼接算法伪造被沈知微借 440Hz 差拍解调当众拆穿，并购签约被陆沉舟叫停，原盘已被风控双人封存"
+    unknown_facts:
+      - "加密母带(PRP_01)底层竟串入了第二人的起搏器微漏磁脉冲"
+      - "自己在幕后黑手眼中只是随时可弃的替罪羊"
+    relations:
+      CHR_01: "被当众拆穿伪造爆音的敌对旧搭档（彻底破防并转入抵赖状态）"
+      CHR_02: "当场叫停并购并封存母带的风控压制方"
+      CHR_04: "绝对服从自己的心腹下属"
+      CHR_05: "幕后金主与施压方"
+      CHR_06: "不知其真实操盘身份（仅接触过变声指令）"
+
+  CHR_04:
+    name: "林曼"
+    role: "L1 小反派 / 霖城声学实验室主管"
+    active_look: "CHR_04_TBD_EP02"
+    voice_id: "VOICE_CHR_04_TBD"
+    status: "alive_offscreen"
+    first_appearance: "EP02"
+    public_identity: "声学实验室日常管理主管"
+    true_identity: "周叙白心腹执行者，伪造入库日志时间戳"
+    core_motivation: "依附周叙白升迁，掩盖自己伪造入库时间戳罪证"
+    known_facts:
+      - "自己替周叙白篡改过三年前母带入库日志"
+    unknown_facts:
+      - "伪噪波篡改痕迹可被沈知微用 DSP 逆向剥离"
+    relations:
+      CHR_01: "敌视与排挤"
+      CHR_02: "畏惧的风控高层"
+      CHR_03: "绝对效忠对象"
+      CHR_05: "间接仰仗的幕后集团副董"
+      CHR_06: "仅知其为学界泰斗，不知幕后关联"
+
+  CHR_05:
+    name: "赵坤成"
+    role: "L3 大反派 / 霖城集团副董"
+    active_look: "CHR_05_TBD_EP10"
+    voice_id: "VOICE_CHR_05_TBD"
+    status: "alive_offscreen"
+    first_appearance: "EP07（声音）/ EP10（正式露面）"
+    public_identity: "霖城集团百亿并购主导副董"
+    true_identity: "三年前违规资金转移案主谋之一，与顾怀安利益捆绑"
+    core_motivation: "强推并购填平资金窟窿，彻底销毁所有原始声纹数据"
+    known_facts:
+      - "周叙白替他们剪过音频"
+      - "顾怀安(CHR_06)才是当年亲自下令抹掉那七秒的关键同盟"
+    unknown_facts:
+      - "沈知微手中持有未被销毁的加密母带(PRP_01)"
+    relations:
+      CHR_01: "眼中钉、必欲压制的阻碍者"
+      CHR_02: "表面合作、实则提防的天衡风控总监"
+      CHR_03: "可弃工具人"
+      CHR_04: "基层执行棋子（可随时切割）"
+      CHR_06: "暗线利益共犯与总操盘同盟"
+
+  CHR_06:
+    name: "顾怀安"
+    role: "L4 隐藏终极反派 / 退休声学泰斗"
+    active_look: "CHR_06_TBD_EP09"
+    voice_id: "VOICE_CHR_06_TBD"
+    status: "alive_offscreen"
+    first_appearance: "EP08（线索提及）/ EP09（书房露面）"
+    public_identity: "德高望重的退休声学教授、沈知微恩师"
+    true_identity: "真正的微漏磁心脏起搏器持有者与七秒伪证总操盘手"
+    core_motivation: "掩盖十年前科研专利舞弊与软禁陆衡(NPC_01)真相，维持学术清誉"
+    known_facts:
+      - "自己三年前在境外更换了定制心脏起搏器（后意外微撞导致屏蔽层微漏磁，自己未察觉已串扰进录音残轨）"
+      - "当年课题助理陆衡(NPC_01)曾作为手术担保人并撞破专利舞弊，遂联合赵坤成将其秘密软禁在境外疗养点"
+      - "三年前那晚车内拔电源时自己就在场，是自己用变声指令安排了掩盖"
+    unknown_facts:
+      - "屏蔽层微漏磁形成的周期性电磁脉冲已串扰进原始母带超低频残轨"
+      - "陆沉舟早已在暗中追查兄长陆衡失踪真相"
+    relations:
+      CHR_01: "表面慈爱护短的恩师，实则企图利用她定位残轨以便销毁"
+      CHR_02: "初期低估、后期极力防备的风控调查者（陆衡之弟）"
+      CHR_03: "隔离接触的远端弃子（仅通过变声指令联系）"
+      CHR_04: "无直接往来的边缘执行者"
+      CHR_05: "利益捆绑共犯"
+
+background_npc_registry:
+  NPC_01:
+    name: "陆衡"
+    relation_to_cast: "陆沉舟(CHR_02)失踪三年的兄长；前顾怀安(CHR_06)课题组助理"
+    arc_summary: "三年前替顾怀安办理境外心脏起搏器手术担保时意外核查出十年前专利舞弊原稿，随后失踪被秘密软禁于境外偏远疗养点；EP21 身份实锤串联，EP29 依法获救与陆沉舟重逢。"

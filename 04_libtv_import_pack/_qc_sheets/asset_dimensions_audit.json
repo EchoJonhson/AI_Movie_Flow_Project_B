@@ -1,0 +1,362 @@
+{
+  "clean_delivery_png_count": 35,
+  "expected_clean_delivery_png_count": 35,
+  "qc_sheet_png_count": 5,
+  "expected_qc_sheet_png_count": 5,
+  "csv_shot_rows": 16,
+  "checked_relative_refs": 108,
+  "missing_refs": [],
+  "ratio_failures": [],
+  "mp4_files_found": [],
+  "template_repo_git_dirty": "",
+  "clean_assets": [
+    {
+      "folder": "01_characters",
+      "file": "01_characters/CHR_01_沈知微_LOOK_A_三视图.png",
+      "width": 1344,
+      "height": 756,
+      "size_bytes": 1216866,
+      "expected_orientation": "16:9_landscape",
+      "ratio_ok": true
+    },
+    {
+      "folder": "01_characters",
+      "file": "01_characters/CHR_01_沈知微_LOOK_A_定妆立绘_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1157807,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "01_characters",
+      "file": "01_characters/CHR_02_陆沉舟_LOOK_A_三视图.png",
+      "width": 1344,
+      "height": 756,
+      "size_bytes": 1300172,
+      "expected_orientation": "16:9_landscape",
+      "ratio_ok": true
+    },
+    {
+      "folder": "01_characters",
+      "file": "01_characters/CHR_02_陆沉舟_LOOK_A_定妆立绘_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1323061,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "01_characters",
+      "file": "01_characters/CHR_03_周叙白_LOOK_A_三视图.png",
+      "width": 1344,
+      "height": 756,
+      "size_bytes": 1234718,
+      "expected_orientation": "16:9_landscape",
+      "ratio_ok": true
+    },
+    {
+      "folder": "01_characters",
+      "file": "01_characters/CHR_03_周叙白_LOOK_A_定妆立绘_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1242711,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "02_scenes",
+      "file": "02_scenes/LOC_01_天衡听证签约厅_主视角_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1342127,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "02_scenes",
+      "file": "02_scenes/LOC_01_天衡听证签约厅_反打视角_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1264089,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "02_scenes",
+      "file": "02_scenes/LOC_02_地下声纹鉴定舱_主视角_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1441909,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "02_scenes",
+      "file": "02_scenes/LOC_02_地下声纹鉴定舱_反打视角_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1300021,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "03_props_and_details",
+      "file": "03_props_and_details/EP01_DET_01_母带拍案微距_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1374702,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "03_props_and_details",
+      "file": "03_props_and_details/EP01_DET_02_缺口音叉激振特写_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1174720,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "03_props_and_details",
+      "file": "03_props_and_details/EP01_DET_03_香槟倾洒碎光_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1571918,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "03_props_and_details",
+      "file": "03_props_and_details/EP01_DET_04_沈知微瞳孔倒影极特写_9x16.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1477270,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "03_props_and_details",
+      "file": "03_props_and_details/PRP_01_加密声纹母带盘_设定图.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1279628,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "03_props_and_details",
+      "file": "03_props_and_details/PRP_02_缺口基准音叉_设定图.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1498044,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH01_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1288846,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH02_尾帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1229091,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH02_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1304397,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH03_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1415610,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH04_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1372298,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH05_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1309643,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH06_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1479669,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH07_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1380012,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH08_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1468864,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH09_尾帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1308539,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH09_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1309120,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH10_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1395629,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH11_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1302548,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH12_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1371266,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S01_SH13_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1490824,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S02_SH01_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1316375,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S02_SH02_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1439514,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S02_SH03_尾帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1373269,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    },
+    {
+      "folder": "04_ep01_keyframes_9x16",
+      "file": "04_ep01_keyframes_9x16/EP01_S02_SH03_首帧.png",
+      "width": 756,
+      "height": 1344,
+      "size_bytes": 1372649,
+      "expected_orientation": "9:16_portrait",
+      "ratio_ok": true
+    }
+  ],
+  "qc_sheets": [
+    {
+      "file": "_qc_sheets/QC_01_characters_assets.png",
+      "width": 980,
+      "height": 1558,
+      "size_bytes": 1200744
+    },
+    {
+      "file": "_qc_sheets/QC_02_scenes_and_props.png",
+      "width": 890,
+      "height": 1144,
+      "size_bytes": 1558971
+    },
+    {
+      "file": "_qc_sheets/QC_03_ep01_insert_details.png",
+      "width": 1140,
+      "height": 592,
+      "size_bytes": 1129597
+    },
+    {
+      "file": "_qc_sheets/QC_04_ep01_keyframes_SH01_SH08.png",
+      "width": 860,
+      "height": 1624,
+      "size_bytes": 2326043
+    },
+    {
+      "file": "_qc_sheets/QC_05_ep01_keyframes_SH09_SH16.png",
+      "width": 1060,
+      "height": 1516,
+      "size_bytes": 2127077
+    }
+  ],
+  "all_checks_pass": true
+}

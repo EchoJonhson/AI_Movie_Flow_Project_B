@@ -1,0 +1,28 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B5 - 台词逐句测时与 LibTV 镜头档位锁秒"
+session_domain: "domain_2_previs"
+
+active_skill: "deterministic_timing_script (macOS say -v Tingting + wave duration)"
+mode: "writer"
+readonly_advisors:
+  - "liyue-aigc/seedance-2-5-video-director"
+
+inputs_frozen:
+  - "episodes/ep01/01_script_final.md@v1.1"
+  - "03_global_assets/assets_registry.yaml@v1.0"
+
+scope: "EP01 全部 15 句对白/OS 逐句参考干声实测（精确到 0.1s），映射至 16 个分镜的 LibTV 5s/10s 模型档位"
+
+constraints:
+  episode_duration_sec: "60-90"
+  libtv_slot_tiers: [5, 10]
+  no_mp4_output: true
+  hard_stop_stage: "Stage B6"
+
+output_target: "episodes/ep01/03_timing/dialogue_timing.json"
+
+gate_criteria:
+  - "15 句对白/OS 逐一具备 tts_measured_sec (0.1s 精度) 与公式校验时长"
+  - "无任何单句实测秒数超出所属镜头档位容量（留足 >=0.5s 表演气口或拆正反打）"
+  - "16 镜总档位时长落在 60-90s 预算区间内"

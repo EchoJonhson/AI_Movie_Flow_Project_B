@@ -1,0 +1,37 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B3 - EP01 分集剧本与黄金钩子撰写"
+session_domain: "domain_1_story"
+
+active_skill: "0xsline/short-drama"
+mode: "writer"
+readonly_advisors:
+  - "qiyan233/novelops-skill"
+
+inputs_frozen:
+  - "00_series_brief.md@v1.1"
+  - "01_series_plan/master_outline.md@v1.1 (EP01 条目)"
+  - "02_novelops_state/characters_matrix.yaml@EP00_INIT"
+  - "02_novelops_state/hooks_ledger.yaml@EP00_INIT"
+  - "02_novelops_state/world_rules.yaml@EP00_INIT"
+
+scope: "仅撰写 EP01《那七秒的呼吸》初稿剧本（S01 天衡听证签约厅 + S02 地下声纹鉴定舱）"
+
+constraints:
+  episode_duration_sec: "60-90"
+  episode_words_cn: "280-420 (纯对白+OS汉字红线，目标中心值 320-365 字)"
+  aspect_ratio: "9:16"
+  max_clear_characters_ep01: 3
+  no_english_prompts_in_script: true
+  hard_stop_stage: "Stage B6"
+
+output_target: "episodes/ep01/01_script_draft.md"
+
+gate_criteria:
+  - "前 3 秒视觉/台词强钩子，每 20-25 秒情绪翻转，集尾强悬念断章"
+  - "明确区分【开口对白】与【内心OS】（降低后续 LibTV 口型崩坏率）"
+  - "严禁越界使用 CHR_01/02/03 在 EP00_INIT 尚未获知的秘密"
+  - "落实 Gate 1-2 ISS_13：PRP_03 仅系厅外通道近场擦肩捕获缓存，非远距隔墙扫频"
+  - "绝对不含任何英文生图提示词"
+
+on_upstream_conflict: "停止生成正文，先上报冲突文件路径与矛盾点。"

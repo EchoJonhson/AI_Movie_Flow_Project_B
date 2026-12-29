@@ -1,0 +1,45 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B2 - 全剧复用实体视觉资产库生成与多模态QC"
+session_domain: "domain_2_previs"
+
+active_skill: "62656456/ai-film-skills (character-asset / scene-asset / prop-asset)"
+mode: "writer"
+readonly_advisors:
+  - "0xsline/short-drama"
+  - "liyue-aigc/seedance-2-5-video-director"
+
+inputs_frozen:
+  - "00_series_brief.md@v1.0"
+  - "01_series_plan/master_outline.md@v1.0"
+  - "02_novelops_state/characters_matrix.yaml@EP00_INIT"
+  - "02_novelops_state/world_rules.yaml@EP00_INIT"
+  - ".skills_cache/aifilm_character_asset.md"
+  - ".skills_cache/aifilm_scene_asset.md"
+  - ".skills_cache/aifilm_prop_asset.md"
+
+scope: "全剧 12 张复用母版视觉资产实体出图（3 位主角各定妆立绘9:16+四视图角色表 = 6 张；2 个常驻主场景各主视角+反打视角无人空镜9:16 = 4 张；2 个全局核心道具微距设定图9:16 = 2 张）+ 多模态看图 QC + assets_registry.yaml 建档"
+
+constraints:
+  aspect_ratio: "9:16 (除四视图角色设定表采用宽幅排版外，其余 9 张均严格为 9:16 竖屏)"
+  safe_zone_bottom_pct: "18-22"
+  headroom_top_pct: "10-14"
+  clean_assets_no_text: true
+  max_parallel_image_gen: 2
+  hard_stop_stage: "Stage B6"
+
+output_target:
+  - "03_global_assets/assets_registry.yaml"
+  - "03_global_assets/characters/*.png"
+  - "03_global_assets/locations/*.png"
+  - "03_global_assets/props/*.png"
+  - "04_libtv_import_pack/01_characters/*.png"
+  - "04_libtv_import_pack/02_scenes/*.png"
+  - "04_libtv_import_pack/03_props_and_details/PRP_*.png"
+
+gate_criteria:
+  - "全部 12 张母版图实际落盘并通过 read_file 多模态看图质检"
+  - "同框色调统一（冷青5600K × 琥珀3200K 写实都市悬疑电影感），三位主角主色系与轮廓辨识度高"
+  - "零伪字/标签（三视图禁含 FRONT/SIDE/BACK）、零UI框、零水印、零手指畸形、底部20%无关键信息遮挡"
+
+on_upstream_conflict: "停止出图并修正上游资产锚点后再重试。"

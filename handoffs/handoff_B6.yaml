@@ -1,0 +1,34 @@
+handoff_version: "1.0"
+project_type: "flow_b"
+stage: "Stage B6 - EP01 分镜时间轴、静帧与细节插镜实体生成及 LibTV 导入包封装 (硬性制作终点)"
+session_domain: "domain_2_previs"
+
+active_skill: "liyue-aigc/seedance-2-5-video-director"
+mode: "writer"
+readonly_advisors:
+  - "62656456/ai-film-skills"
+  - "qiyan233/novelops-skill"
+
+inputs_frozen:
+  - "episodes/ep01/01_script_final.md@v1.1"
+  - "episodes/ep01/03_timing/dialogue_timing.json"
+  - "03_global_assets/assets_registry.yaml@v1.0"
+  - "02_novelops_state/*.yaml@EP01_END"
+  - ".skills_cache/seedance_director_liyue.md"
+
+scope: "EP01 全集 16 镜 (S01_SH01..SH13, S02_SH01..SH03) 分镜导演时间轴、提示词冲突诊断、4 张细节插镜图 + 16 张首帧 + 3 张关键尾帧实体生成、QC 接触表与 04_libtv_import_pack/ 封装"
+
+constraints:
+  aspect_ratio: "9:16"
+  safe_zone_bottom_pct: "18-22"
+  headroom_top_pct: "10-14"
+  clean_assets_no_text: true
+  hard_stop_boundary: "禁止执行 Stage B7（视频生成）与 Stage B8（FFmpeg/Remotion剪辑与MP4混流）"
+  no_mp4_output: true
+
+output_target:
+  - "episodes/ep01/04_storyboard/storyboard_timeline.md"
+  - "episodes/ep01/04_storyboard/prompts_ready.md"
+  - "episodes/ep01/05_keyframes/*.png"
+  - "episodes/ep01/06_details/*.png"
+  - "04_libtv_import_pack/*"
